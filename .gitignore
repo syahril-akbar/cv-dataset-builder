@@ -1,0 +1,20 @@
+# Dataset (Jangan upload ribuan foto ke GitHub)
+dataset/
+
+# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE - Visual Studio Code
+.vscode/
+
+# IDE - PyCharm
+.idea/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
